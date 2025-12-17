@@ -1,0 +1,326 @@
+main.checkout {
+  padding: 50px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 50px;
+}
+
+main.checkout > h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+main.checkout > form {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+main.checkout > form > .checkout-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 50px;
+}
+
+main.checkout > form > .checkout-container > .checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+main.checkout > form > .checkout-container > .checkout-form > .indentification {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 740px;
+  height: 344px;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  padding: 30px;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  input {
+  width: 335px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+  padding: 0 15px;
+}
+
+input::placeholder {
+  font-size: 16px;
+  font-weight: 300;
+  color: #979899;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  > div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  > div
+  label {
+  display: block;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  .w-full
+  input {
+  width: 100%;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  .w-full
+  select {
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  padding: 0 40px 0 20px;
+  border: 1px solid #d9d9d9;
+  color: #000;
+  font-size: 16px;
+  font-weight: 300;
+
+  background-image: url("/Maper/assets/icons/arrow-down-select.svg");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  div.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  > .block-3 {
+  display: flex;
+  flex-direction: row !important;
+  align-items: center;
+}
+
+main.checkout
+  > form
+  > .checkout-container
+  > .checkout-form
+  > .indentification
+  > div
+  > .block-3
+  input {
+  width: 220px;
+}
+
+.payment-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 740px;
+  height: auto;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  padding: 30px;
+}
+
+.payment-section h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.payment-section p {
+  color: #777;
+  font-size: 14px;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment-option {
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  height: 40px;
+  padding: 0 20px;
+  display: flex;
+  background-color: #fff;
+  transition: border 0.2s ease;
+}
+
+.payment-option.active {
+  background-color: #f4f4f4;
+  padding: 0px;
+  flex-direction: column;
+  height: auto;
+}
+
+.payment-option img {
+  object-fit: contain;
+}
+
+.payment-option.active > label {
+  padding: 14px 18px;
+  height: 40px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.payment-option label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 500;
+  width: 100%;
+}
+
+.payment-option input[type="radio"] {
+  margin-right: 10px;
+}
+
+.payment-logo {
+  height: 22px;
+}
+
+.credit-card-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 20px;
+}
+
+.credit-card-fields input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.card-row {
+  display: flex;
+  gap: 10px;
+}
+
+.card-row input {
+  flex: 1;
+}
+
+button.btn-primary {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #e43259;
+  color: white;
+  font-size: 20px;
+  border-radius: 100px;
+  gap: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+a.btn {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.lembrete-section {
+  width: 740px;
+  height: 145px;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.lembrete-section h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.lembrete-section > .input-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}

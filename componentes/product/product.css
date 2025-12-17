@@ -1,0 +1,317 @@
+main.product-page {
+  padding: 42px 100px;
+  padding-bottom:0px ;
+}
+
+main > .breadcrumbs {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: lighter;
+  color: black;
+      margin-left: 30px;
+}
+
+main > .breadcrumbs > strong {
+  text-transform: capitalize;
+  font-size: 16px;
+}
+
+main > .breadcrumbs > .arrow {
+  font-size: 10px;
+}
+
+main > .container {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main > .container > .product-grid {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+main > .container > .product-grid > .gallery {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 25px;
+  width: 675px;
+}
+
+main > .container > .product-grid > .gallery > .main-image {
+  width: 500px;
+  height: 585px;
+  background-color: #f7f7f7;
+  border-radius: 30px;
+
+  box-shadow: -0px -0px 5px 2px rgba(0, 0, 0, 0.12);
+  -webkit-box-shadow: -0px -0px 5px 2px rgba(0, 0, 0, 0.12);
+  -moz-box-shadow: -0px -0px 5px 2px rgba(0, 0, 0, 0.12);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main > .container > .product-grid > .gallery > .main-image > #mainImg {
+  width: 390px;
+  height: 100%;
+  object-fit: contain;
+}
+
+main > .container > .product-grid > .gallery > .thumbnails {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+main > .container > .product-grid > .gallery > .thumbnails > img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  padding: 10px 0;
+
+  box-shadow: -0px -0px 5px 2px rgba(0, 0, 0, 0.12);
+  -webkit-box-shadow: -0px -0px 5px 2px rgba(0, 0, 0, 0.12);
+  -moz-box-shadow: -0px -0px 5px 2px rgba(0, 0, 0, 0.12);
+
+  border-radius: 30px;
+  background-color: #f7f7f7;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+main > .container > .product-grid > .details {
+  width: 515px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+main > .container > .product-grid > .details > h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+main > .container > .product-grid > .details > .meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+main > .container > .product-grid > .details > .meta > .avaliacao {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+main
+  > .container
+  > .product-grid
+  > .details
+  > .meta
+  > .avaliacao
+  > .avaliacao-texto {
+  font-size: 12px;
+  color: black;
+}
+
+main > .container > .product-grid > .details > .meta > .price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  flex: 1;
+}
+
+main > .container > .product-grid > .details > .meta > .price > .new,
+main > .container > .product-grid > .details > .meta > .price > .price2 > .new {
+  font-size: 32px;
+  font-weight: bold;
+  color: #e43259;
+}
+
+main > .container > .product-grid > .details > .meta > .price > .price2 > .old {
+  font-size: 32px;
+  font-weight: bold;
+  color: black;
+  text-decoration: line-through;
+  text-decoration-color: #e43259;
+  margin-left: 25px;
+}
+
+main > .container > .product-grid > .details > .meta > .price > .price-percent {
+  font-size: 32px;
+  font-weight: bold;
+  color: #e43259;
+}
+
+main > .container > .product-grid > .details > .description {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+main > .container > .product-grid > .details > .description > h1 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+main > .container > .product-grid > .details > .description > p {
+  font-size: 16px;
+  font-weight: lighter;
+  line-height: 24px;
+  text-align: justify;
+}
+
+main > .container > .product-grid > .details > .btn-indisponivel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 50px;
+  border-radius: 30px;
+  background-color: black;
+  color: white;
+  gap: 17px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 400;
+  cursor: not-allowed;
+  margin-bottom: 25px;
+}
+
+main > .container > .product-grid > .details > .actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  width: 120px;
+  height: 40px;
+  border-radius: 100px;
+  padding: 0 12px;
+  text-align: center;
+}
+
+.quantity-control button {
+  border: 0;
+  font-size: 20px;
+  background-color: transparent;
+  line-height: 1;
+  cursor: pointer;
+  font-weight: 400;
+  text-align: center;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantity-control .quantity {
+  min-width: 28px;
+  text-align: center;
+  display: inline-block;
+}
+
+
+
+main > .container > .product-grid > .details > .actions > button.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 370px;
+  height: 50px;
+  border-radius: 30px;
+  background-color: #e43259;
+  color: white;
+  gap: 17px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 400;
+  cursor: pointer;
+  border: 0;
+}
+
+main > .container > .product-grid > .details > .actions > button.btn-primary > img {
+  width: 21px;
+  height: 21px;
+}
+
+/* Collapsible */
+.collapsible {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background-color: white;
+  border-top: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 25px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+}
+
+.collapsible > span {
+  font-size: 16px;
+  font-weight: 500;
+}
+.collapsible-icon {
+  transition: transform 0.28s ease;
+}
+
+.collapsible-content {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  margin-top: 8px;
+}
+.collapsible-content.open {
+  width: 100%;
+  opacity: 1;
+  max-height: 800px;
+}
+.collapsible-body {
+  text-align: justify;
+  padding-bottom: 12px;
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.category {
+  font-size: 16px;
+  font-weight: lighter;
+  margin-top: 22px;
+}

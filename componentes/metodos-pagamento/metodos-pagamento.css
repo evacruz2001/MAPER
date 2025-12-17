@@ -1,0 +1,47 @@
+.envio-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e43259;
+  color: white;
+  gap: 30px;
+  height: 100px;
+}
+
+.envio-bar > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.envio-bar > div.container-cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+@media (max-width: 700px) {
+  .envio-bar {
+    font-size: 14px;
+    text-align: center;
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .envio-bar > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .envio-bar > div > p {
+    font-size: 14px;
+  }
+
+  .envio-bar > div.container-cards > img {
+    width: 50px;
+    height: auto;
+  }
+}

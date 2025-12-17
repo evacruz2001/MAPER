@@ -1,0 +1,195 @@
+main {
+  padding: 50px 100px;
+}
+
+main > .breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+main > .breadcrumbs > a {
+  font-size: 16px;
+  color: black;
+  font-weight: lighter;
+  text-decoration: none;
+}
+
+main > .breadcrumbs > span {
+  font-size: 16px;
+  color: black;
+  font-weight: medium;
+  text-decoration: none;
+}
+
+main > .row {
+  margin-top: 50px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: center;
+  gap: 50px;
+}
+
+menu {
+  width: 400px;
+  height: auto;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+menu > h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+menu > .sub-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+menu > .sub-menu > a {
+  display: flex;
+  align-items: center;
+
+  font-size: 16px;
+  font-weight: normal;
+  width: 100%;
+  height: 40px;
+  color: black;
+  text-decoration: none;
+  padding: 0 20px;
+}
+
+menu > .sub-menu > a.active {
+  background: #e43259;
+  color: white;
+  border-radius: 10px;
+}
+
+menu > .sub-menu > a.logout {
+  border: 1px solid black;
+  border-radius: 10px;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.form {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.form > h1 {
+  width: 100%;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.form > hr {
+  margin-top: 0;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.form > .identification {
+  width: 795px;
+  padding: 30px;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+}
+
+.form > .identification > h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.form > .identification > .group-identification {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.form > .identification > .group-identification > div {
+  display: flex;
+  gap: 10px;
+}
+
+.form > .identification > .group-identification input {
+  width: 360px;
+  height: 40px;
+  padding: 0 20px;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.form > .identification > .group-identification > div > .input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form > .identification > .group-identification > .w-full,
+.form > .identification > .group-identification > .w-full input {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form > .identification > .group-identification > .block-3 {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.form > .identification > .group-identification > .block-3 input {
+  width: 235px;
+}
+.form > .identification > .group-identification select {
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  padding: 0 40px 0 20px;
+  border: 1px solid #d9d9d9;
+  color: #000;
+  font-size: 16px;
+  font-weight: 300;
+
+  background-image: url("/Maper/assets/icons/arrow-down-select.svg");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.form > .identification > .center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.form > .identification > .center > button.update {
+  width: 360px;
+  height: 40px;
+  background-color: #979899;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}

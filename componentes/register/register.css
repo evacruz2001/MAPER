@@ -1,0 +1,104 @@
+.register-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 120px;
+  margin-bottom: 50px;
+}
+
+.register-wrapper > form {
+  width: 450px;
+  border: 1px solid #d9d9d9;
+  padding: 50px;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-wrapper > form > h2 {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.register-wrapper > form > label {
+  font-size: 16px;
+  font-weight: 300;
+  margin-bottom: 5px;
+}
+
+.register-wrapper > form > input,
+.register-wrapper > form > .password-field > input {
+  width: 100%;
+  height: 40px !important;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-size: 16px;
+  font-weight: lighter;
+}
+
+.register-wrapper > form > input::placeholder,
+.register-wrapper > form > .password-field > input::placeholder {
+  font-size: 16px;
+  font-weight: lighter;
+  color: #979899;
+}
+
+.register-wrapper > form > .password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.register-wrapper > form > .password-field > button.toggle-eye {
+  background: none;
+  border: none;
+  position: absolute;
+  right: 20px;
+  cursor: pointer;
+}
+
+.register-wrapper > form > .forgot {
+  margin-top: 5px;
+  text-align: right;
+  color: black;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.register-wrapper > form > button {
+  width: 100%;
+  height: 40px;
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.register-wrapper > form > .register {
+  margin-top: 20px;
+  text-align: center;
+  color: black;
+  font-size: 16px;
+  font-weight: lighter;
+}
+
+.register-wrapper > form > .register > a {
+  color: #e43259;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.error-message {
+  color: #d8000c;
+  border-radius: 15px;
+  text-align: left;
+  font-size: 14px;
+}

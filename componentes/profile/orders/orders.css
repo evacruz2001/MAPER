@@ -1,0 +1,283 @@
+main {
+  padding: 50px 100px;
+}
+
+main > .breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+main > .breadcrumbs > a {
+  font-size: 16px;
+  color: black;
+  font-weight: lighter;
+  text-decoration: none;
+}
+
+main > .breadcrumbs > span {
+  font-size: 16px;
+  color: black;
+  font-weight: medium;
+  text-decoration: none;
+}
+
+main > .row {
+  margin-top: 50px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: row;
+  gap: 50px;
+}
+
+menu {
+  width: 400px;
+  height: auto;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+menu > h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+menu > .sub-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+menu > .sub-menu > a {
+  display: flex;
+  align-items: center;
+
+  font-size: 16px;
+  font-weight: normal;
+  width: 100%;
+  height: 40px;
+  color: black;
+  text-decoration: none;
+  padding: 0 20px;
+}
+
+menu > .sub-menu > a.active {
+  background: #e43259;
+  color: white;
+  border-radius: 10px;
+}
+
+menu > .sub-menu > a.logout {
+  border: 1px solid black;
+  border-radius: 10px;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.orders-content {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.orders-content > h1 {
+  width: 100%;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.orders-content > hr {
+  margin-top: 0;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.orders-content > .identification {
+  width: 795px;
+  padding: 40px 30px 40px 30px;
+  border: 1px solid #d9d9d9;
+  border-radius: 30px;
+  margin-bottom: 15px;
+}
+
+.orders-content > .identification:last-child {
+  margin-bottom: 0;
+}
+
+.orders-content > .identification > hr {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.orders-content > .identification > h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.orders-content > .identification > .info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.orders-content > .identification > .info > .left {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.orders-content > .identification > .info span.date,
+.orders-content > .identification > .info span.total-price {
+  font-weight: bold;
+}
+
+.orders-content > .identification > .info button.see-less {
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+  color: #e43259;
+  font-size: 16px;
+  width: 77px;
+}
+
+.orders-content > .identification > .info-order {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.orders-content > .identification > .info-order > .top {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.orders-content > .identification > .info-order > .top > span {
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.orders-content > .identification > .info-order > .top > .address > .endereco {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.orders-content > .identification > .info-order > .top > .address {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.orders-content > .identification > .info-order > .order-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.orders-content > .identification > .info-order > .order-details h1 {
+  font-size: 16px;
+}
+
+.orders-content > .identification > .info-order > .order-details > .products {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.orders-content
+  > .identification
+  > .info-order
+  > .order-details
+  > .products
+  > .product {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.orders-content
+  > .identification
+  > .info-order
+  > .order-details
+  > .products
+  > .product
+  > .left {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.orders-content
+  > .identification
+  > .info-order
+  > .order-details
+  > .products
+  > .product
+  > .left
+  > .info-product {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.orders-content
+  > .identification
+  > .info-order
+  > .order-details
+  > .products
+  > .product
+  > .left
+  > .info-product
+  > span.product-category {
+  margin-bottom: 10px;
+  color: #969696;
+}
+
+.orders-content
+  > .identification
+  > .info-order
+  > .order-details
+  > .products
+  > .product
+  > .left
+  > .info-product
+  span.product-name,
+span.product-price {
+  font-weight: bold;
+}
+
+.orders-content
+  > .identification
+  > .info-order
+  > .order-details
+  > .products
+  > .product
+  img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  border: 1px solid #d9d9d9;
+  object-fit: contain;
+}

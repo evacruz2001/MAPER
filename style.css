@@ -1,0 +1,125 @@
+.banner {
+  width: 100%;
+}
+
+.banner >  img {
+  width: 100%;
+}
+
+.banner > a> img {
+  width: 100%;
+}
+
+.banner2 {
+  display: block;
+}
+
+.banner3 {
+  display: none;
+}
+
+hr {
+  width: 660px;
+  border: 0.5px solid #d6d6d6;
+  margin: 50px auto;
+}
+
+hr.mobile {
+  display: block;
+}
+
+.slogan-center {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.slogan-center > h1 {
+  color: #e43259;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.slogan-center > h2 {
+  color: #e43259;
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.mt-50 {
+  margin-top: 50px;
+}
+
+.modal-newsletter {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  display: none;
+}
+
+.modal-newsletter-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  text-align: center;
+  position: relative;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: red;
+}
+
+.banner4 {
+  display: none;
+}
+@media (max-width: 700px) {
+  .banner2 {
+    display: none;
+  }
+  .banner3 {
+    display: block;
+  }
+  .banner4 {
+    display: block;
+    margin-top: 30px;
+  }
+  .product-highlights {
+    margin-top: 30px !important;
+  }
+
+  hr {
+    width: 200px;
+    margin: 30px auto;
+  }
+
+  hr.mobile {
+    display: none;
+  }
+  .slogan-center > h1 {
+    font-size: 18px;
+  }
+  .slogan-center > h2 {
+    font-size: 16px;
+  }
+
+  .newsletter {
+    margin-top: 0 !important;
+  }
+}

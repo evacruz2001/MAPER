@@ -1,0 +1,45 @@
+.envio-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  background-color: #e43259;
+  color: white;
+  border-radius: 30px;
+  padding: 0 150px;
+  gap: 100px;
+  height: 100px;
+    max-width: 1240px;
+}
+
+.envio-bar > div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+@media (max-width: 700px) {
+  .envio-bar {
+    font-size: 14px;
+    text-align: center;
+    padding: 0 25px;
+    margin: 0 16px;
+    gap: 15px;
+  }
+
+  .envio-bar > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .envio-bar > div > img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .envio-bar > div > p {
+    font-size: 14px;
+  }
+}

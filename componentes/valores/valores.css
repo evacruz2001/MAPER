@@ -1,0 +1,128 @@
+.valores {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  gap: 30px;
+  padding: 50px 80px;
+  background-image: url("/Maper/assets/banners/BackgroudValores.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.valores > .container {
+  position: relative;
+  width: 294px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 11px;
+}
+
+.valores > .container > h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.valores > .cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.valores > .cards > .card {
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.valores > .cards > .card > .card-bottom {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  width: 250px;
+  height: 240px;
+  min-height: 240px;
+  max-height: 240px;
+  background-color: #f2f2f2;
+  border: 1px solid #e43259;
+  border-radius: 23px;
+    box-shadow: -0px -0px 4px 0px #e43259;
+  -webkit-box-shadow: -0px -0px 4px 0px #e43259;
+  -moz-box-shadow: -0px -0px 4px 0px #e43259;
+}
+
+.valores > .cards > .card > .card-bottom > h1 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.valores > .cards > .card > .card-bottom > p {
+  flex: 1;
+  justify-content: center;
+  align-content: center;
+  font-size: 16px;
+  font-weight: 300;
+  text-align: center;
+  width: 220px;
+}
+
+@media (max-width: 700px) {
+  .valores {
+    padding: 0 16px;
+    background-image: url("/Maper/assets/valores/Backgroud.svg");
+    background-repeat: no-repeat;
+    padding-bottom: 30px;
+  }
+  .cards {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .valores > .cards > .card {
+    width: 170px;
+    height: 232px;
+    max-height: 232px;
+    min-height: 232px;
+    gap: 15px;
+  }
+  .valores > .cards > .card > img {
+    width: auto;
+    height: 54px;
+  }
+  .valores > .cards > .card > .card-bottom {
+    width: 170px;
+    height: 163px;
+    min-height: 163px;
+    max-height: 163px;
+    font-size: 14px;
+    padding: 0;
+    padding: 17px 0;
+    justify-content: space-between;
+    box-shadow: -0px -0px 4px 0px #e43259;
+    -webkit-box-shadow: -0px -0px 4px 0px #e43259;
+    -moz-box-shadow: -0px -0px 4px 0px #e43259;
+  }
+
+  .valores > .cards > .card > .card-bottom > h1 {
+    font-size: 14px;
+  }
+  .valores > .cards > .card > .card-bottom > p {
+    flex: 0;
+    width: 160px;
+    height: 95px;
+    font-size: 14px;
+  }
+
+  .valores  {
+    gap: 24px;
+  }
+}

@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: "Nunito Sans", sans-serif !important;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  font-family: "Nunito Sans", sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-input-placeholder {
+  font-family: "Nunito Sans", sans-serif !important;
+}
+:-ms-input-placeholder {
+  font-family: "Nunito Sans", sans-serif !important;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.cart-toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #111;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0.9;
+  z-index: 1000;
+}
+
+span.plus {
+  z-index: 800;
+}
+
+:disabled {
+  background-color: #f3f3f3;
+  cursor: not-allowed;
+}
